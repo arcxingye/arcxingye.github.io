@@ -2,7 +2,6 @@ Welcome
 
 你可能感兴趣的
 *   [TP回小游戏](https://xingye.me/game/new/index.php)
-*   [聊天室](https://amemei-lists-chat-room.hf.space/room/@xingye)
 *   [amemei的黄油](https://amemei9f-lists.top/)
 *   [rickroll大全](https://arcxingye.github.io/rr/)
 
