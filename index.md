@@ -4,7 +4,7 @@ Welcome
 *   [TP回小游戏](https://xingye.me/game/new/index.php)
 *   [聊天室](https://amemei-lists-chat-room.hf.space/room/@xingye)
 *   [amemei的黄油](https://amemei9f-lists.top/)
-*   [rickroll二维码获取](https://arcxingye.github.io/rr/qrcode5)
+*   [rickroll二维码获取](https://arcxingye.github.io/rr/qrcode)
 
 不感兴趣的
 *   [低价稳定AI中转站](https://ai.wenhualab.com/register?aff=WA53QTYSKFGV)
